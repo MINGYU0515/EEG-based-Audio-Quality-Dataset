@@ -62,7 +62,7 @@ and `audio_id`.
 ## Access to the Remaining EEG Data
 
 To request EEG data from the remaining participants, email
-[mingyuli@mails.cuc.edu.cn](mailto:mingyuli@mails.cuc.edu.cn). Access is
+[hushuzhan@cuc.edu.cn](mailto:hushuzhan@cuc.edu.cn). Access is
 subject to approval and a signed Data Use Agreement (DUA).
 
 The audio and EEG data are available for **non-commercial use only**.
