@@ -6,7 +6,7 @@ EEG data from five participants are available through Google Drive.
 
 [Download the public EEG subset](https://drive.google.com/drive/folders/1G6Pja5qrqvSV7vGtYgRudm7ubKKaulya?usp=sharing)
 
-EEG was sampled at 1,000 Hz. Each 8-second epoch contains 8,000 samples and is aligned to the onset of the corresponding audio stimulus. The clean reference segment is presented during the first 4 seconds, followed by the AAC-distorted segment from 4 to 8 seconds.
+EEG was sampled at 1,000 Hz. Each 8-second epoch contains 8,000 samples and is aligned to the onset of the corresponding audio stimulus. The clean reference segment is presented during the first 4 seconds, followed by the distorted segment from 4 to 8 seconds.
 
 ## Accompanying Files
 
